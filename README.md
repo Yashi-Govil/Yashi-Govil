@@ -1,6 +1,6 @@
 # Hi, I'm Yashi Govil
 
-**Data Analyst | Excel, SQL & Power BI | Financial and Business Analytics**
+**Data Analyst | MIS Analyst | Business Analyst**
 
 I'm a Commerce graduate from the University of Lucknow. At BIMTECH’s Bloomberg Lab, I helped faculty and students find and analyse financial data for research. My portfolio includes projects on wearable activity, online retail, advertising, and sales reporting.
 
