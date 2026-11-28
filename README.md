@@ -57,4 +57,5 @@ I cleaned datasets, built Excel lookup tables and KPI dashboards, and presented 
 - **Bachelor of Commerce** — University of Lucknow, 2023.
 ## Connect with me
 
-[LinkedIn](https://www.linkedin.com/in/yashi-govil/) · [Email](mailto:yashigovil142@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/yashi-govil/) - Yashi Govil
+[Email](mailto:yashigovil142@gmail.com) - yashigovil142@gmail.com
