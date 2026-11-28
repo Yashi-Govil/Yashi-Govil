@@ -1,72 +1,60 @@
 # Hi, I'm Yashi Govil
 
-Data Analyst | Excel | MySQL | Power BI | Tableau | Python | Bloomberg | CMIE Prowess
-India | Open to full-time and internship opportunities  
+**Data Analyst | Excel, SQL & Power BI | Financial and Business Analytics**
 
----
+I'm a Commerce graduate from the University of Lucknow. At BIMTECH’s Bloomberg Lab, I helped faculty and students find and analyse financial data for research. My portfolio includes projects on wearable activity, online retail, advertising, and sales reporting.
 
-## About Me
+I’m open to full-time data analyst roles and analytics internships.
 
-- Certified in **Data Analytics Master Course** from **IIM Skills**
-- Worked as a **Data Analyst** at BIMTECH
-- Completed a hands-on **Data Analytics Internship** at IIM Skills
-- Built a stakeholder-focused Power BI dashboard via **Tata Forage Virtual Experience**
-- Skilled in Excel, R, Python (Pandas), Alteryx, Power BI, Tableau, and MySQL Workbench
+## Featured project
 
----
+### [Bellabeat | Fitbit Activity Analysis](https://github.com/Yashi-Govil/bellabeat-fitbit-analysis)
 
-## Certifications & Courses
+When are Fitbit users most active, and how could Bellabeat use that information to time a walking reminder?
 
-- **IIM Skills – Data Analytics Master Course**  
-  _Covered Excel, MySQL, Power BI, Tableau, Python, R, Alteryx_  
-  _Worked on real datasets with end-to-end projects in dashboarding, EDA, and SQL modeling_
+I used Excel to analyse 970 daily records and 22,682 hourly records from 35 Fitbit users in April 2016. The most active hour started at 7 PM, with 603 steps on average, followed closely by noon at 593. Based on that finding, I recommended testing an evening reminder against a midday reminder to see which works better for Bellabeat users.
 
----
+## Experience
 
-## Projects
+**Data Analyst, Bloomberg Lab | Birla Institute of Management Technology (BIMTECH)**  
+I used Bloomberg Terminal and CMIE Prowess to retrieve company financials, market data, and economic indicators for faculty and student research. I also cleaned and organised datasets in Excel and tracked lab usage.
 
-### **IIM Skills – Module Final Projects**
-- [Excel-dashboard-project](https://github.com/Yashi-Govil/Excel-dashboard-project)  
-  Created an interactive Excel dashboard using Pivot Tables, Charts, and Slicers to track and visualize sales performance.
+**Data Analyst Intern | IIM SKILLS**  
+I cleaned datasets, built Excel lookup tables and KPI dashboards, and presented my findings to my mentor. For my Google Ads project, I used MySQL, Power BI, and Python to explore traffic and keyword performance.
 
-- [Python-EDA-project-IIM-SKILLS](https://github.com/Yashi-Govil/Python-EDA-project-IIM-SKILLS)  
-  Performed exploratory data analysis with Pandas, Matplotlib, and Seaborn to identify trends and patterns.
+## Other projects
 
-- [Power-Bi-final-project-IIM-SKILLS](https://github.com/Yashi-Govil/Power-Bi-final-project-IIM-SKILLS)  
-  Cleaned data in Power Query, applied DAX measures, and designed an interactive dashboard.
+| Project | What I worked on |
+| --- | --- |
+| [Google Ads Traffic Analysis](https://github.com/Yashi-Govil/iim-skills-internship-project) | Prepared advertising data, designed a MySQL schema, built a Power BI dashboard, and analysed keywords in Python. |
+| [Tata Online Retail Analysis · Forage](https://github.com/Yashi-Govil/forage-tata-project) | Framed eight business questions for a CEO and CMO, built a Power BI dashboard, and presented the findings in a recorded briefing. |
+| [Excel Sales Dashboard](https://github.com/Yashi-Govil/Excel-dashboard-project) | Built an interactive sales report with PivotTables, charts, and slicers so users could filter and compare performance. |
+| [MySQL and Power BI Integration](https://github.com/Yashi-Govil/MySQL-Power-Bi--integration-project-IIM-SKILLS) | Structured CSV data, mapped table relationships in MySQL Workbench, and connected the database to Power BI. |
+| [Power BI Dashboard](https://github.com/Yashi-Govil/Power-Bi-final-project-IIM-SKILLS) | Transformed data in Power Query and wrote DAX measures for an interactive dashboard. |
+| [Exploratory Data Analysis in Python](https://github.com/Yashi-Govil/Python-EDA-project-IIM-SKILLS) | Used Pandas to explore a dataset and Matplotlib and Seaborn to visualise patterns. |
+| [Netflix Catalogue Analysis](https://github.com/Yashi-Govil/Tableau-Netflix-analysis-IIM-SKILLS) | Built a Tableau dashboard to explore how the catalogue varied by genre, country, and release year. |
+| [COVID-19 Data Analysis](https://github.com/Yashi-Govil/Tableau-covid19-analysis-IIM-SKILLS) | Used Tableau to compare case trends and death rates across countries. |
 
-- [MySQL-Power-BI--integration-project-IIM-SKILLS](https://github.com/Yashi-Govil/MySQL-Power-Bi--integration-project-IIM-SKILLS)  
-  Cleaned and structured CSV data, created an EER diagram in MySQL, and connected it to Power BI for dashboard creation.
+## Tools and skills
 
-- [Tableau–Netflix-analysis-IIM-SKILLS](https://github.com/Yashi-Govil/Tableau-Netflix-analysis-IIM-SKILLS)  
-  Analyzed Netflix content trends by genre, country, and release year; created an interactive Tableau dashboard.
+- **Excel** — PivotTables, XLOOKUP, data cleaning, validation, and dashboards
+- **SQL** — MySQL and MySQL Workbench for querying and structuring data
+- **Business intelligence** — Power BI, Power Query, DAX, and Tableau
+- **Python** — Pandas, Matplotlib, and Seaborn for exploratory analysis
+- **Financial research** — Bloomberg Terminal and CMIE Prowess
+- **Additional coursework** — R and Alteryx
 
-- [Tableau–covid-19-analysis-IIM-SKILLS](https://github.com/Yashi-Govil/Tableau-covid19-analysis-IIM-SKILLS)  
-  Visualized COVID-19 case trends, death rates, and country comparisons in Tableau.
+## Education and Certifications
 
----
+- **Google Data Analytics Professional Certificate** — Google, via Coursera (2026)  
+  Completed nine courses covering data preparation, cleaning, analysis, visualisation, Python, and a capstone project. For my capstone, I analysed Fitbit activity data in Excel to develop marketing recommendations for Bellabeat. [View my Bellabeat project](https://github.com/Yashi-Govil/bellabeat-fitbit-analysis) · [Verify capstone course](https://coursera.org/verify/FGTP0QDEJ6LO)
 
-### **Other Projects**
-- [IIM Skills Internship Project](https://github.com/Yashi-Govil/iim-skills-internship-project)  
-  Cleaned and prepared Google Ads traffic data, designed schema in MySQL Workbench, built a Power BI dashboard, and performed keyword-based analysis in Python.
+- **Data Analytics Master Course** — IIM SKILLS  
+  Completed hands-on projects using Excel, MySQL, Power BI, Tableau, and Python.
 
-- [Tata Forage Power BI Project](https://github.com/Yashi-Govil/forage-tata-project)  
-  Developed a CEO/CMO dashboard from Onlineretail data, framed business questions, cleaned data, and delivered insights in a recorded presentation.
+- **Bloomberg Certifications** — Bloomberg Finance Fundamentals, Bloomberg Market Concepts, Bloomberg Environmental, Social & Governance, and Bloomberg Spreadsheet Analysis.
 
----
+- **Bachelor of Commerce** — University of Lucknow, 2023.
+## Connect with me
 
-## Tools & Technologies
-![Excel](https://img.shields.io/badge/-Excel-217346?style=flat-square&logo=microsoft-excel&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Power BI](https://img.shields.io/badge/-Power%20BI-F2C811?style=flat-square&logo=power-bi&logoColor=black)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Tableau](https://img.shields.io/badge/-Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)
-
----
-
-## Connect With Me
-- [LinkedIn](https://www.linkedin.com/in/yashi-govil/?isSelfProfile=true) 
-- [GitHub](https://github.com/Yashi-Govil)
-- yashigovil142@gmail.com
-
+[LinkedIn](https://www.linkedin.com/in/yashi-govil/) · [Email](mailto:yashigovil142@gmail.com)
