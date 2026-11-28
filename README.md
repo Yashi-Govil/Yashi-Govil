@@ -50,7 +50,7 @@ I cleaned datasets, built Excel lookup tables and KPI dashboards, and presented 
 
 - **Google Data Analytics Professional Certificate** — Google via Coursera (2026) · Completed nine courses covering data preparation, cleaning, analysis, visualisation, Python, and a capstone project. For my capstone, I analysed Fitbit activity data in Excel to develop marketing recommendations for Bellabeat. [View my Bellabeat project](https://github.com/Yashi-Govil/bellabeat-fitbit-analysis) · [Verify capstone course](https://coursera.org/verify/FGTP0QDEJ6LO)
   
-- **IIM SKILLS** — [Data Analytics Master Course](certificates/IIM_SKILLS_Data_Analytics.pdf)
+- **IIM SKILLS** — [Data Analytics Master Course](Data Analytics Master Course.pdf)
 
 ### Bloomberg Certificates
 
