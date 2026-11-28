@@ -46,17 +46,18 @@ I cleaned datasets, built Excel lookup tables and KPI dashboards, and presented 
 
 ## Education and Certifications
 
-- **Google Data Analytics Professional Certificate** — Google, via Coursera (2026)  
-  Completed nine courses covering data preparation, cleaning, analysis, visualisation, Python, and a capstone project. For my capstone, I analysed Fitbit activity data in Excel to develop marketing recommendations for Bellabeat. [View my Bellabeat project](https://github.com/Yashi-Govil/bellabeat-fitbit-analysis) · [Verify capstone course](https://coursera.org/verify/FGTP0QDEJ6LO)
-
-- **Data Analytics Master Course** — IIM SKILLS  
-  Completed hands-on projects using Excel, MySQL, Power BI, Tableau, and Python.
-
-- **Bloomberg Certifications** — Bloomberg Finance Fundamentals, Bloomberg Market Concepts, Bloomberg Environmental, Social & Governance, and Bloomberg Spreadsheet Analysis.
-
 - **Bachelor of Commerce** — University of Lucknow, 2023.
-## Connect with me
 
+- **Google Data Analytics Professional Certificate** — Google via Coursera (2026) · Completed nine courses covering data preparation, cleaning, analysis, visualisation, Python, and a capstone project. For my capstone, I analysed Fitbit activity data in Excel to develop marketing recommendations for Bellabeat. [View my Bellabeat project](https://github.com/Yashi-Govil/bellabeat-fitbit-analysis) · [Verify capstone course](https://coursera.org/verify/FGTP0QDEJ6LO)
+  
+- **IIM SKILLS** — [Data Analytics Master Course](certificates/IIM_SKILLS_Data_Analytics.pdf)
+
+### Bloomberg Certificates
+
+- [Bloomberg Finance Fundamentals (BFF)](certificates/Bloomberg_Finance_Fundamentals.pdf)
+- [Bloomberg Market Concepts (BMC)](certificates/Bloomberg_Market_Concepts.pdf)
+- [Bloomberg Environmental, Social & Governance (ESG)](certificates/Bloomberg_ESG.pdf)
+- [Bloomberg Spreadsheet Analysis (BSA)](certificates/Bloomberg_Spreadsheet_Analysis.pdf)
 ## Connect with me
 
 - [LinkedIn](https://www.linkedin.com/in/yashi-govil/)
